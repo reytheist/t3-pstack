@@ -7,7 +7,7 @@ Tell `poteto-mode` your goal and it runs the workflow that fits: reproduce and r
 ## What it contains
 
 - Skills: upstream's skill text, with its Cursor mechanics rewritten for T3. Each appears as `/t3-pstack:<name>`.
-- Agents: `poteto-agent`, `comment-sicko`, and the two thermo-nuclear reviewers, each read by path in a `delegate_task` brief.
+- Agents: no persona files. A `delegate_task` brief opens with poteto-mode's `worker.md` pointer, names its role inline, and points at the routed skill's own SKILL.md where one applies.
 - A session-start hook that tells each chat T3 Code starts when to enter `poteto-mode`, unless your model sheet turns it off.
 - Local scripts for watching pull requests, checking plans, and auditing worktrees.
 
